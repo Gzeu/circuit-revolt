@@ -7,7 +7,7 @@ import { Game } from './scenes/Game';
 import { GameOver } from './scenes/GameOver';
 
 const config: Phaser.Types.Core.GameConfig = {
-  type: Phaser.WEBGL,
+  type: Phaser.AUTO,
   width: 960,
   height: 540,
   backgroundColor: 'transparent',
