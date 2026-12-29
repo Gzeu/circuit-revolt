@@ -51,9 +51,9 @@ export class SubsystemLogic {
         return Number(value) < Number(condition.value);
       case '>':
         return Number(value) > Number(condition.value);
-      case '==':
+      case ' === ':
         return value === condition.value;
-      case '!=':
+      case ' !== ':
         return value !== condition.value;
       default:
         return false;
