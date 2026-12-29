@@ -22,6 +22,8 @@ export class Boot extends Phaser.Scene {
 
   private applyPaletteToDOM(): void {
     const root = document.documentElement;
+    if (!root) return;
+
     for (const [variable, value] of Object.entries(Boot.PALETTE)) {
       root.style.setProperty(variable, value);
     }
