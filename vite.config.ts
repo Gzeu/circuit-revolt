@@ -28,5 +28,6 @@ export default defineConfig({
     port: 5173,
     open: true,
     strictPort: true,
+    host: true,
   },
 });
