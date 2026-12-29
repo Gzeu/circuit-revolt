@@ -5,7 +5,7 @@ export type Point = {
 
 export type Condition = {
   field: string;
-  operator: '<' | '>' | ' === ' | ' !== ';
+  operator: '<' | '>' | '==' | '!=';
   value: number | boolean;
 };
 
