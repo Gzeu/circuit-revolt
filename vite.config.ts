@@ -12,6 +12,7 @@ export default defineConfig({
     assetsInlineLimit: 100_000_000,
     chunkSizeWarningLimit: 100_000_000,
     cssCodeSplit: false,
+    minify: 'terser',
     rollupOptions: {
       output: {
         inlineDynamicImports: true,
@@ -26,8 +27,8 @@ export default defineConfig({
   },
   server: {
     port: 5173,
-    open: true,
+    open: false,
     strictPort: true,
-    host: '0.0.0.0',
+    host: '127.0.0.1',
   },
 });
